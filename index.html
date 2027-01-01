@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="assets/logo.jpg">
+<style>body{margin:0}</style>
+<title>El Fogón Casa Quinta</title>
+<meta name="claude:search" content="Sitio de El Fogón Casa Quinta en Villa Constitución, Santa Fe. Se consulta fecha, duración y personas, y se reserva por WhatsApp. Video de fogón, tarifas, fotos y condiciones.">
+<meta name="description" content="Casa quinta en Villa Constitución, Santa Fe. Pileta, parrilla y salón para tus encuentros. Consultá tu fecha por WhatsApp.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+/* video hero con tarjeta de reserva; bandas crema y carbón del branding */
+:root{--crema:#F6EDE3;--papel:#FFFBF6;--carbon:#1F1D1B;--tinta:#241D17;--suave:#5F5347;--marron:#7A4B25;--brasa:#D98E45;--linea:#E2D4C3;
+--titulo:'EB Garamond',Georgia,serif;--texto:'Figtree',system-ui,sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--crema);color:var(--tinta);font:16px/1.55 var(--texto)}
+*{box-sizing:border-box}
+h1,h2,h3{font-family:var(--titulo);font-weight:600;margin:0;line-height:1.1;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,48px)}h3{font-size:27px}
+p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
+a{color:var(--marron)}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.in{max-width:1200px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.sec{padding-block:clamp(56px,8vw,96px);display:flex;flex-direction:column;gap:32px}
+.bajada{color:var(--suave);font-size:18px;max-width:62ch}
+:focus-visible{outline:3px solid var(--brasa);outline-offset:3px}
+
+/* menú: el fondo se rellena desde abajo */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--carbon);color:var(--crema)}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:10px}
+.marca{display:flex;align-items:center;gap:12px;color:var(--crema);text-decoration:none;font:600 23px/1 var(--titulo)}
+.marca img{width:50px;height:50px;border-radius:50%}
+nav{display:flex;gap:4px}
+nav a{color:var(--crema);text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:500;background:linear-gradient(var(--brasa),var(--brasa)) bottom/100% 0 no-repeat;transition:background-size .28s ease,color .28s ease}
+nav a:hover,nav a:focus-visible,nav a.activo{background-size:100% 100%;color:var(--carbon)}
+
+/* botones: relleno lateral, elevación y pulsación */
+.btn{--fondo:var(--marron);--letra:#fff;--relleno:#B56A2C;position:relative;display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border:2px solid var(--fondo);border-radius:10px;font:700 16px var(--texto);text-decoration:none;cursor:pointer;color:var(--letra);
+background:linear-gradient(var(--relleno),var(--relleno)) left/0 100% no-repeat var(--fondo);transition:background-size .35s ease,transform .2s ease,box-shadow .2s ease,border-color .35s,color .2s}
+.btn:hover{background-size:100% 100%;border-color:var(--relleno);transform:translateY(-3px);box-shadow:0 10px 22px rgba(60,30,5,.28);color:var(--letra)}
+.btn:active{transform:translateY(0) scale(.97);box-shadow:none}
+.linea{--fondo:transparent;--letra:var(--marron);--relleno:var(--marron);border-color:var(--marron)}
+.linea:hover{color:#fff}
+.claro{--fondo:var(--papel);--letra:var(--tinta);--relleno:var(--brasa)}
+
+/* hero */
+.hero{position:relative;background:#17100A;isolation:isolate}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(14,8,3,.82),rgba(14,8,3,.35) 60%,rgba(14,8,3,.55))}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:48px;align-items:center;min-height:min(780px,calc(100svh - 70px));padding-block:48px}
+.hero h1{font-size:clamp(44px,6.2vw,78px);color:#fff;line-height:1}
+.hero .lema{color:#F3D9B8;font:500 24px var(--titulo)}
+.hero p{color:#F6EDE3;font-size:18px;max-width:46ch}
+.intro{display:flex;flex-direction:column;gap:20px;min-width:0}
+.pausa{align-self:flex-start;background:rgba(0,0,0,.45);color:#fff;border:1px solid rgba(255,255,255,.5);border-radius:99px;min-height:40px;padding:0 16px;font:500 14px var(--texto);cursor:pointer}
+
+.card{background:var(--papel);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:16px;box-shadow:0 24px 60px rgba(0,0,0,.45);min-width:0}
+.card h2{font-size:32px}
+.card label,.rot{font-weight:600;display:flex;flex-direction:column;gap:6px}
+input[type=date]{width:100%;min-width:0;height:48px;border:1px solid #A8927A;border-radius:10px;padding:0 12px;font:400 16px var(--texto);background:#fff;color:var(--tinta);color-scheme:light}
+.ops{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.ops button{min-height:64px;border:1px solid #A8927A;border-radius:10px;background:#fff;color:var(--tinta);font:500 13px var(--texto);cursor:pointer;transition:transform .2s,background-color .2s,border-color .2s}
+.ops b{display:block;font-size:17px}
+.ops button:not(:disabled):hover{transform:translateY(-2px);border-color:var(--marron);background:#FBF0E2}
+.ops button[aria-pressed=true]{border:2px solid var(--marron);background:#F2E2CC}
+.ops button:disabled{background:#EDE8E1;color:#6E655B;cursor:not-allowed}
+.fila{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.paso{display:flex;align-items:center;gap:8px}
+.paso button{width:46px;height:46px;border:1px solid #A8927A;border-radius:10px;background:#fff;color:var(--tinta);font-size:22px;cursor:pointer;transition:background-color .2s,color .2s,transform .15s}
+.paso button:hover{background:var(--marron);color:#fff}.paso button:active{transform:scale(.9)}
+.paso output{min-width:38px;text-align:center;font-weight:700;font-size:19px}
+.total{font:600 38px var(--titulo);font-variant-numeric:tabular-nums}
+.nota{font-size:13px;color:var(--suave)}
+.hero .card p{color:var(--suave);font-size:14px;max-width:none}
+
+.tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.plan{background:var(--papel);border:1px solid var(--linea);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:12px;transition:transform .25s,box-shadow .25s}
+.plan:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(60,30,5,.14)}
+.plan p{flex-grow:1}.plan .precio{flex-grow:0;font:600 46px var(--titulo);color:var(--marron)}
+.plan.largo{background:var(--carbon);color:var(--crema);border-color:var(--carbon)}.plan.largo .precio{color:var(--brasa)}
+
+.banda{background:#EDE0CF}
+.tres>li{border-top:3px solid var(--marron);padding-top:16px}
+.incluye article{display:flex;flex-direction:column;gap:14px;min-width:0}
+.foto{aspect-ratio:4/3;border-radius:14px;overflow:hidden}
+.incluye li{padding:10px 0;border-bottom:1px solid var(--linea)}
+
+.oscura{background:var(--carbon);color:var(--crema)}.oscura .bajada{color:#D5C5B0}
+.gal{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.gal button{height:240px;grid-column:span 2;padding:0;border:0;border-radius:12px;overflow:hidden;cursor:zoom-in;background:#000;position:relative}
+.gal button:nth-child(-n+2){grid-column:span 3;height:340px}
+.gal img{transition:transform .5s ease}.gal button:hover img{transform:scale(1.06)}
+dialog{border:0;padding:0;background:transparent;max-width:94vw;max-height:94vh}
+dialog::backdrop{background:rgba(10,6,3,.9)}
+dialog img{width:auto;height:auto;max-width:94vw;max-height:80vh;min-width:min(700px,94vw);object-fit:contain;border-radius:10px}
+dialog div{display:flex;justify-content:center;padding-top:12px}
+
+.cond{max-width:900px}
+details{border-bottom:1px solid #CFBBA2}
+summary{cursor:pointer;min-height:60px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:600;font-size:18px;list-style:none;transition:color .2s}
+summary:hover{color:var(--marron)}summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:26px;color:var(--marron)}details[open] summary::after{content:"\2212"}
+details div{display:flex;flex-direction:column;gap:8px;padding-bottom:20px}
+
+.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;align-items:center}
+.dos>div{min-width:0;display:flex;flex-direction:column;gap:18px}
+.contacto li{padding:12px 0;border-bottom:1px solid #CFBBA2;overflow-wrap:anywhere}
+.cierre{background:var(--marron);color:#fff;text-align:center}.cierre .sec{align-items:center}
+footer{background:var(--carbon);color:#D5C5B0;font-size:14px;text-align:center}footer .in{padding-block:32px 40px}
+.barra{display:none}
+
+@media (max-width:900px){
+ nav{display:none}
+ .tres,.dos{grid-template-columns:minmax(0,1fr)}
+ .hero .in{grid-template-columns:minmax(0,1fr);gap:32px;min-height:0;padding-block:0 32px}
+ .hero video{height:min(620px,88svh);bottom:auto}
+ .hero::after{background:linear-gradient(rgba(14,8,3,.25),rgba(14,8,3,.6) 360px,#17100A min(620px,88svh))}
+ .intro{min-height:min(560px,80svh);justify-content:flex-end}
+ .gal{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .gal button,.gal button:nth-child(n){grid-column:span 1;height:170px}
+ .gal button:nth-child(1){grid-column:span 2;height:220px}
+ .barra{display:flex;gap:10px;position:sticky;bottom:0;z-index:15;background:var(--papel);border-top:1px solid var(--linea);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+ .barra .btn{flex:1;padding:0 12px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.btn:hover,.plan:hover{transform:none}}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="in">
+  <a class="marca" href="#inicio"><img src="assets/logo.jpg" alt="Logo de El Fogón Casa Quinta">El Fogón</a>
+  <nav aria-label="Secciones">
+   <a href="#tarifas">Tarifas</a><a href="#incluye">Qué incluye</a><a href="#galeria">Galería</a><a href="#condiciones">Condiciones</a><a href="#ubicacion">Ubicación</a>
+  </nav>
+  <a class="btn" href="#reservar" style="min-height:44px">Reservar</a>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+ <video id="fuego" autoplay muted loop playsinline preload="auto" poster="assets/fuego.jpg" aria-hidden="true"><source src="assets/fuego.mp4" type="video/mp4"></video>
+ <div class="in">
+  <div class="intro">
+   <h1>Reservá tu fecha en El Fogón</h1>
+   <p class="lema">Donde los buenos momentos encuentran su lugar.</p>
+   <p>Casa quinta privada en Villa Constitución, Santa Fe, con pileta, parrilla, fogonero y salón para celebrar junto a familia y amigos.</p>
+   <button type="button" class="pausa" id="pausa">Pausar video</button>
+  </div>
+  <div class="card" id="reservar">
+   <div><h2>Consultá disponibilidad</h2><p>Completá los datos y seguí por WhatsApp.</p></div>
+   <label for="fecha">Fecha<input type="date" id="fecha"></label>
+   <div class="rot" id="rdur">Duración</div>
+   <div class="ops" role="group" aria-labelledby="rdur">
+    <button type="button" data-h="4" aria-pressed="false"><b>4 hs</b>$150.000</button>
+    <button type="button" data-h="8" aria-pressed="false"><b>8 hs</b>$200.000</button>
+    <button type="button" data-h="12" aria-pressed="true"><b>12 hs</b>$250.000</button>
+   </div>
+   <p class="nota" id="aviso">4 y 8 horas: disponibles de lunes a jueves.</p>
+   <div class="fila"><strong>Personas</strong>
+    <div class="paso"><button type="button" id="menos" aria-label="Quitar una persona">−</button><output id="personas">20</output><button type="button" id="mas" aria-label="Agregar una persona">+</button></div>
+   </div>
+   <div class="fila" style="border-top:1px solid var(--linea);padding-top:12px"><span>Total estimado</span><span class="total" id="total">$250.000</span></div>
+   <p class="nota" id="detalle">Incluye hasta 30 personas.</p>
+   <a class="btn" id="wa" target="_blank" rel="noopener" href="https://wa.me/5493400582515">Consultar por WhatsApp</a>
+   <p class="nota">Seña mínima de $100.000 para confirmar. También podés <a id="wa2" target="_blank" rel="noopener" href="https://wa.me/543364410997">escribirle a Leonel</a>.</p>
+  </div>
+ </div>
+</section>
+
+<section class="in sec" id="tarifas">
+ <div><h2>Elegí cuánto tiempo quedarte</h2><p class="bajada">Todo lo que brindamos está incluido en el precio.</p></div>
+ <div class="tres">
+  <article class="plan"><h3>4 horas</h3><p class="precio">$150.000</p><p>Disponible de lunes a jueves.</p><a class="btn linea" href="#reservar" data-elegir="4">Elegir 4 horas</a></article>
+  <article class="plan"><h3>8 horas</h3><p class="precio">$200.000</p><p>No disponible de viernes a domingo inclusive.</p><a class="btn linea" href="#reservar" data-elegir="8">Elegir 8 horas</a></article>
+  <article class="plan largo"><h3>12 horas</h3><p class="precio">$250.000</p><p>Una opción ideal para disfrutar de El Fogón con más tiempo y tranquilidad.</p><a class="btn claro" href="#reservar" data-elegir="12">Elegir 12 horas</a></article>
+ </div>
+ <p class="bajada">Hasta 30 personas incluidas. Cada persona extra suma $8.000. El horario de ingreso y finalización se establece según la modalidad contratada.</p>
+</section>
+
+<section class="banda" aria-labelledby="h-pasos">
+ <div class="in sec"><h2 id="h-pasos">Reservar es simple</h2>
+  <ol class="tres">
+   <li><h3>1. Consultá tu fecha</h3><p>Elegí día, duración y cantidad de personas, y escribinos.</p></li>
+   <li><h3>2. Señá la reserva</h3><p>Seña mínima de $100.000, por transferencia bancaria o en efectivo.</p></li>
+   <li><h3>3. Disfrutá</h3><p>La reserva queda confirmada una vez recibido el pago correspondiente.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section class="in sec" id="incluye">
+ <div><h2>Qué incluye tu reserva</h2><p class="bajada">En El Fogón pensamos en cada detalle para que no tengas que preocuparte por nada.</p></div>
+ <div class="tres incluye">
+  <article><div class="foto"><img src="assets/galeria.jpg" alt="Galería techada con parrilla y bancos"></div><h3>Espacios y exteriores</h3><ul><li>Pileta</li><li>Fogonero</li><li>Parrilla</li><li>Tablones</li><li>Sillas y bancos</li><li>Mesitas de decoración para tortas</li></ul></article>
+  <article><div class="foto"><img src="assets/cocina.jpg" alt="Cocina con horno industrial, heladeras y barra"></div><h3>Cocina equipada</h3><ul><li>Vajilla súper completa</li><li>Heladeras</li><li>Horno industrial</li><li>Horno moderno</li><li>Microondas</li><li>Cafetera</li><li>Pava eléctrica</li></ul></article>
+  <article><div class="foto"><img src="assets/salon.jpg" alt="Salón con mesa larga y ventiladores de techo"></div><h3>Comodidades</h3><ul><li>Baños completos, interiores y exteriores</li><li>Agua caliente y fría</li><li>Aire acondicionado</li><li>Calefactores</li><li>Wi-Fi</li><li>Televisor</li></ul></article>
+ </div>
+</section>
+
+<section class="oscura" id="galeria">
+ <div class="in sec">
+  <div><h2>Conocé el lugar</h2><p class="bajada">Tocá una foto para verla más grande.</p></div>
+  <div class="gal">
+   <button type="button" aria-label="Ampliar foto de la pileta"><img src="assets/pileta.jpg" alt="Pileta al atardecer junto a la casa"></button>
+   <button type="button" aria-label="Ampliar foto del salón armado"><img src="assets/salon-evento.jpg" alt="Salón armado para un evento con mesas en U"></button>
+   <button type="button" aria-label="Ampliar foto del patio"><img src="assets/patio.jpg" alt="Patio con pileta en un día de sol"></button>
+   <button type="button" aria-label="Ampliar foto de la galería"><img src="assets/galeria.jpg" alt="Galería techada con parrilla"></button>
+   <button type="button" aria-label="Ampliar foto del salón"><img src="assets/salon.jpg" alt="Salón con mesa larga"></button>
+  </div>
+ </div>
+</section>
+<dialog id="visor" aria-label="Foto ampliada"><img id="grande" alt=""><div><button type="button" class="btn claro" id="cerrar">Cerrar</button></div></dialog>
+
+<section class="in sec cond" id="condiciones">
+ <div><h2>Condiciones de reserva</h2><p class="bajada">Para garantizar una buena experiencia para todos.</p></div>
+ <div>
+  <details open><summary>Reserva, seña y medios de pago</summary><div><p>Para confirmar la fecha se solicita una seña mínima de $100.000.</p><p>La reserva queda confirmada una vez recibido el pago correspondiente.</p><p>Aceptamos transferencia bancaria y efectivo.</p></div></details>
+  <details open><summary>Cancelación y cambio de fecha</summary><div><p>En caso de cancelación por parte del cliente, la seña no será reintegrada.</p><p>La seña podrá utilizarse para solicitar un cambio de fecha, sujeto a disponibilidad.</p><p>El cambio de fecha deberá solicitarse con anticipación.</p><p>Si la nueva fecha tiene una tarifa diferente, se deberá abonar la diferencia correspondiente.</p><p>Una vez realizado el cambio, la nueva reserva queda sujeta a las mismas condiciones.</p></div></details>
+  <details><summary>Responsable y cantidad de personas</summary><div><p>La reserva debe estar a cargo de una persona mayor de 20 años, responsable durante el uso de las instalaciones.</p><p>La reserva incluye hasta 30 personas. Por cada persona extra se abona un adicional de $8.000.</p><p>La cantidad total de personas debe informarse al momento de reservar.</p></div></details>
+  <details><summary>Horarios y cuidado del espacio</summary><div><p>El horario de ingreso y finalización se establece según la modalidad contratada.</p><p>Solicitamos cuidar las instalaciones, el mobiliario y los elementos proporcionados durante la estadía.</p></div></details>
+  <details><summary>Normas y uso de la pileta</summary><div><p>No está permitido fumar dentro de los espacios cerrados.</p><p>No se permiten mascotas.</p><p>El uso de la pileta requiere respetar las indicaciones de seguridad.</p><p>Es obligatorio utilizar la ducha antes de ingresar a la pileta.</p><p>La persona responsable de la reserva debe supervisar el comportamiento y cuidado de los menores.</p></div></details>
+ </div>
+</section>
+
+<section class="banda" id="ubicacion">
+ <div class="in sec"><div class="dos">
+  <div><h2>Dónde estamos</h2><p class="bajada">Villa Constitución, Santa Fe.</p>
+   <a class="btn linea" style="align-self:flex-start" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=-33.238907,-60.339322">Abrir en Google Maps</a></div>
+  <div><h3>Contacto</h3><ul class="contacto">
+   <li>Fátima: <a target="_blank" rel="noopener" href="https://wa.me/5493400582515">+54 9 3400 582515</a><br>fatimafretes007@gmail.com</li>
+   <li>Leonel: <a target="_blank" rel="noopener" href="https://wa.me/543364410997">+54 336 4410997</a><br>leoaroberto36@gmail.com</li>
+   <li>Instagram: <a target="_blank" rel="noopener" href="https://www.instagram.com/elfogoncasaquinta">@elfogoncasaquinta</a></li>
+  </ul></div>
+ </div></div>
+</section>
+
+<section class="cierre"><div class="in sec">
+ <h2>¿Ya tenés una fecha en mente?</h2>
+ <p>Queremos que disfrutes, compartas y celebres en un espacio cuidado y preparado para vos.</p>
+ <a class="btn claro" href="#reservar">Reservar mi fecha</a>
+</div></section>
+</main>
+
+<footer><div class="in">Gracias por elegir El Fogón Casa Quinta · Villa Constitución, Santa Fe</div></footer>
+<div class="barra"><a class="btn linea" href="#tarifas">Ver tarifas</a><a class="btn" href="#reservar">Reservar fecha</a></div>
+
+<script>
+(function(){
+ var $=function(i){return document.getElementById(i)};
+ var PRECIOS={4:150000,8:200000,12:250000}, horas=12, personas=20;
+ var botones=document.querySelectorAll('.ops button');
+ var plata=function(n){return '$'+n.toLocaleString('es-AR')};
+ function finde(f){if(!f)return false;var d=new Date(f+'T12:00:00').getDay();return d===0||d===5||d===6}
+ function pintar(){
+  var f=$('fecha').value, fin=finde(f), h=fin?12:horas;
+  botones.forEach(function(b){var v=+b.dataset.h;b.disabled=fin&&v!==12;b.setAttribute('aria-pressed',v===h)});
+  var extra=Math.max(0,personas-30), total=PRECIOS[h]+extra*8000;
+  $('aviso').textContent=fin?'De viernes a domingo solo está disponible la opción de 12 horas.':'4 y 8 horas: disponibles de lunes a jueves.';
+  $('personas').textContent=personas;
+  $('total').textContent=plata(total);
+  $('detalle').textContent=extra?'Incluye '+extra+(extra===1?' persona extra: ':' personas extra: ')+plata(extra*8000)+'.':'Incluye hasta 30 personas.';
+  var q='?text='+encodeURIComponent('Hola! Quisiera consultar disponibilidad para reservar El Fogón Casa Quinta.\nFecha: '+(f?f.split('-').reverse().join('/'):'a coordinar')+'\nDuración: '+h+' horas\nPersonas: '+personas+'\nTotal estimado: '+plata(total));
+  $('wa').href='https://wa.me/5493400582515'+q;
+  $('wa2').href='https://wa.me/543364410997'+q;
+ }
+ var hoy=new Date();$('fecha').min=new Date(hoy-hoy.getTimezoneOffset()*60000).toISOString().slice(0,10);
+ $('fecha').addEventListener('input',pintar);
+ botones.forEach(function(b){b.onclick=function(){horas=+b.dataset.h;pintar()}});
+ $('menos').onclick=function(){personas=Math.max(1,personas-1);pintar()};
+ $('mas').onclick=function(){personas+=1;pintar()};
+ document.querySelectorAll('[data-elegir]').forEach(function(a){a.addEventListener('click',function(){
+  horas=+a.dataset.elegir;if(horas!==12&&finde($('fecha').value))$('fecha').value='';pintar()})});
+ pintar();
+
+ var v=$('fuego'), p=$('pausa');
+ function rotulo(){p.textContent=v.paused?'Reproducir video':'Pausar video'}
+ v.muted=true;v.onplay=v.onpause=rotulo;
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause()}
+ else{var r=v.play();if(r)r.catch(rotulo)}
+ p.onclick=function(){v.paused?v.play():v.pause()};rotulo();
+
+ var visor=$('visor');
+ document.querySelectorAll('.gal button').forEach(function(b){b.onclick=function(){var i=b.querySelector('img');$('grande').src=i.src;$('grande').alt=i.alt;visor.showModal()}});
+ $('cerrar').onclick=function(){visor.close()};
+ visor.onclick=function(e){if(e.target===visor)visor.close()};
+
+ var enlaces=document.querySelectorAll('nav a');
+ if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)enlaces.forEach(function(a){a.classList.toggle('activo',a.hash==='#'+e.target.id)})})},{rootMargin:'-45% 0px -50% 0px'});
+  document.querySelectorAll('main section[id]').forEach(function(s){io.observe(s)});
+ }
+})();
+</script>
+
+</body>
+</html>
